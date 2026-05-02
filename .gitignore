@@ -1,0 +1,12 @@
+target/
+.classpath
+.project
+.settings/
+*.class
+*.jar
+*.war
+.metadata/
+node_modules/
+dist/
+.env
+.DS_Store
